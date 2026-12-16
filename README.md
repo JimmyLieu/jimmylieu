@@ -3,8 +3,7 @@
     <td style="width:50%">
       <h3>Hey, I'm <strong> jmi</strong>.</h3>
       <p>
-        I enjoy exploring new languages but my main coding language is python.
-        Coding helps me build from the ground up from words to applications.
+
       </p>
     </td>
     <td>
